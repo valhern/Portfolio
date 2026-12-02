@@ -1,0 +1,703 @@
+    <!DOCTYPE html>
+    <html lang="fr">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentin HERNOUX | Portfolio BTS SIO</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    </head>
+
+
+    <body>
+        <div class="bubbles">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+    <section class="hero" id="home">
+
+        <header class="navbar">
+        <a href="#home" class="logo">V.HERNOUX</a>
+
+        <nav class="nav-links">
+            <a class="active" href="#home">Accueil</a>
+            <a href="#apropos">À propos</a>
+            <a href="#certifications">Certifications</a>
+
+            <a href="#parcours">Parcours</a>
+            <a href="#projets">Projets</a>
+            <a href="#veille">Veille</a>
+            
+            
+            <a href="#contact">Contact</a>
+        </nav>
+
+        
+    <div class="right-nav">
+        <button id="langBtn" class="language-btn">FR</button>
+
+        <a href="https://www.linkedin.com/in/valentin-hernoux0/"
+           target="_blank"
+           class="linkedin">
+           LinkedIn
+        </a>
+    </div>
+    </header>
+    
+
+        <div class="hero-content">
+        <h1>Valentin HERNOUX</h1>
+
+        <p class="subtitle">ÉTUDIANT EN BTS SIO - OPTION SISR</p>
+
+        <p class="welcome">Bienvenue sur mon Portfolio</p>
+
+        <div class="buttons">
+            <a href="#apropos" class="button button-transparent">Découvrir mon profil</a>
+            <a href="https://linkedin.com" target="_blank" class="button button-gold">Linkedin</a>
+            <a href="#contact" class="button button-transparent">Me contacter</a>
+            
+            
+        </div>
+        </div>
+
+        <div class="shape shape-one"></div>
+        <div class="shape shape-two"></div>
+        <div class="shape shape-three"></div>
+
+        <a href="#apropos" class="arrow-down">⌄</a>
+    
+
+</section>
+
+    <section class="section about light-section" id="apropos">
+        <h2>À propos de moi</h2>
+
+        <div class="about-container">
+
+  <div class="profile-photo">
+    <img src="IMG_1641.jpg" alt="Photo de Valentin Hernoux">
+  </div>
+
+  <div class="about-content">
+    <h3>Valentin HERNOUX</h3>
+
+    <p>
+      Étudiant en BTS SIO option SISR, je me spécialise dans les solutions
+      d'infrastructure, systèmes et réseaux. Mon parcours me permet
+      d'acquérir des compétences en système, réseaux et sécurité informatique.
+    </p>
+
+    <p>
+      Actuellement en alternance, j'allie théorie et pratique afin de
+      développer une expertise complète dans le domaine des infrastructures IT.
+    </p>
+
+    <a href="cv-valentin-hernoux.pdf"
+   download
+   class="cv-button">
+   Télécharger mon CV ↓
+</a>
+  </div>
+
+</div>
+
+        <h3 class="section-subtitle">Mes Compétences</h3>
+
+<div class="skills-grid">
+
+    <article class="skill-card">
+        <img src="sticker-ticket-bullet-journal-line-art-free-png (1).webp"
+             alt="Ticketing"
+             class="skill-image">
+        <h4>Ticketing</h4>
+        <p>Gestion des incidents, demandes utilisateurs et suivi des tickets.</p>
+    </article>
+
+    <article class="skill-card">
+        <img src="UseCase_What-is-virtualization@2x.png"
+             alt="Virtualisation"
+             class="skill-image">
+        <h4>Virtualisation</h4>
+        <p>Machines virtuelles et environnements de test.</p>
+    </article>
+
+    <article class="skill-card">
+        <img src="azure-active-directory-logo-svg-vector.svg"
+             alt="Active Directory"
+             class="skill-image">
+        <h4>Active Directory</h4>
+        <p>Gestion des utilisateurs, groupes, ordinateurs et droits d'accès.</p>
+    </article>
+
+    <article class="skill-card">
+        <img src="tcp-ip-transmission-control-protocol-internet-protocol-stock-illustration-vector.jpg"
+             alt="TCP/IP Réseaux"
+             class="skill-image">
+        <h4>TCP/IP & Réseaux</h4>
+        <p>Adressage IP, VLAN, routage, commutation et administration réseau.</p>
+    </article>
+
+    <article class="skill-card">
+        <img src="OIP.jpg"
+             alt="Packet Tracer"
+             class="skill-image">
+        <h4>Packet Tracer</h4>
+        <p>Simulation et conception de topologies réseau Cisco.</p>
+    </article>
+
+    <article class="skill-card">
+        <img src="pngtree-artificial-intelligence-ai-system-technology-background-png-image_9068339.png"
+             alt="Intelligence Artificielle"
+             class="skill-image">
+        <h4>Intelligence Artificielle</h4>
+        <p>Utilisation d'outils d'IA pour l'automatisation, l'assistance technique et la productivité.</p>
+    </article>
+
+    <article class="skill-card">
+        <img src="OIP (1).jpg"
+             alt="Windows Server"
+             class="skill-image">
+        <h4>Windows Server</h4>
+        <p>Administration des serveurs Windows, Active Directory, DNS, DHCP et gestion des utilisateurs.</p>
+    </article>
+
+    <article class="skill-card">
+        <img src="OIP (2).jpg"
+             alt="Linux"
+             class="skill-image">
+        <h4>Linux</h4>
+        <p>Administration de systèmes Linux, services réseau, scripts et sécurité.</p>
+    </article>
+
+</div>
+    </section>
+
+    <section class="section parcours-section" id="parcours">
+        <h2>Parcours de formation</h2>
+
+        <div class="timeline cards">
+
+            <!-- Formation group -->
+            <div class="timeline-group" id="group-formation">
+                <div class="group-header" role="button" tabindex="0" aria-expanded="true">
+                    <h3>Formation</h3>
+                    <div class="group-chev">▾</div>
+                </div>
+                <div class="group-body">
+                    <div class="timeline-item" id="form-bts">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card">
+                            <div class="card-header" role="button" tabindex="0" aria-expanded="false">
+                                <div class="card-top">
+                                    <span class="badge blue">EN COURS</span>
+                                    <div class="card-year">2024 - 2026</div>
+                                </div>
+                                <div class="card-title">
+                                    <h4>BTS SIO — Option SISR</h4>
+                                    <strong>MyDigitalSchool — Paris</strong>
+                                </div>
+                                <div class="chev">▾</div>
+                            </div>
+                            <div class="card-body">
+                                <p>Formation en Services Informatiques aux Organisations, option SISR : infrastructures, réseaux et administration.</p>
+                                <div class="card-tags"><span class="tag">Windows Server</span><span class="tag">Réseaux</span><span class="tag">Active Directory</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item" id="form-bac">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card">
+                            <div class="card-header" role="button" tabindex="0" aria-expanded="false">
+                                <div class="card-top">
+                                    <span class="badge">Bac Pro</span>
+                                    <div class="card-year">2022 - 2025</div>
+                                </div>
+                                <div class="card-title">
+                                    <h4>Baccalauréat Professionnel — Systèmes Numériques</h4>
+                                    <strong>Lycée Saint Aspais — Melun</strong>
+                                </div>
+                                <div class="chev">▾</div>
+                            </div>
+                            <div class="card-body">
+                                <p>Formation axée sur les systèmes numériques, le matériel et l'électronique embarquée.</p>
+                                <div class="card-tags"><span class="tag">Électronique</span><span class="tag">Systèmes</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Experience group -->
+            <div class="timeline-group" id="group-experience">
+                <div class="group-header" role="button" tabindex="0" aria-expanded="false">
+                    <h3>Expérience</h3>
+                    <div class="group-chev">▾</div>
+                </div>
+                <div class="group-body">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card">
+                            <div class="card-header" role="button" tabindex="0" aria-expanded="false">
+                                <div class="card-top">
+                                    <span class="badge blue">EN COURS</span>
+                                    <div class="card-year">sept. 2026 – août 2027</div>
+                                </div>
+                                <div class="card-title">
+                                    <h4>Alternance</h4>
+                                    <strong>Entreprise (alternance)</strong>
+                                </div>
+                                <div class="chev">▾</div>
+                            </div>
+                            <div class="card-body">
+                                <p>Sélectionné pour rejoindre l'entreprise en alternance pour une période de deux ans commençant en septembre 2026.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card">
+                            <div class="card-header" role="button" tabindex="0" aria-expanded="false">
+                                <div class="card-top">
+                                    <span class="badge">Stage</span>
+                                    <div class="card-year">1ère & Terminale</div>
+                                </div>
+                                <div class="card-title">
+                                    <h4>Stage — Mairie de Bois-le-Roi</h4>
+                                    <strong>Mairie de Bois-le-Roi</strong>
+                                </div>
+                                <div class="chev">▾</div>
+                            </div>
+                            <div class="card-body">
+                                <p>Stage de 8 semaines au service informatique municipal (support et maintenance).</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                        <div class="card-header" role="button" tabindex="0" aria-expanded="false">
+                            <div class="card-top">
+                                <span class="badge">Stage</span>
+                                <div class="card-year">Seconde</div>
+                            </div>
+                            <div class="card-title">
+                                <h4>Stage — DSI</h4>
+                                <strong>DSI — Vaux-le-Pénil</strong>
+                            </div>
+                            <div class="chev">▾</div>
+                        </div>
+                        <div class="card-body">
+                            <p>Stage de découverte en service informatique : support utilisateur et opérations IT.</p>
+                        </div>
+                    </div>
+                </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section projects-section light-section" id="projets">
+        <h2>Mes Projets</h2>
+
+        <div class="projects-grid">
+        <article class="project-card">
+            <div class="project-visual project-code">
+            <span>&lt;/&gt;</span>
+            </div>
+
+            <div class="project-info">
+            <h3>Portfolio</h3>
+            <p>Création de mon portfolio en autonomie.</p>
+
+            <div class="project-tags">
+                <span>Codage</span>
+                <span>IA</span>
+            </div>
+
+            <a href="#">En savoir plus... →</a>
+            </div>
+        </article>
+
+        <article class="project-card">
+            <div class="project-visual project-network">
+            <span>⌘</span>
+            </div>
+
+            <div class="project-info">
+            <h3>Infrastructure réseau</h3>
+            <p>Conception d'une infrastructure réseau sécurisée.</p>
+
+            <div class="project-tags">
+                <span>Réseau</span>
+                <span>Infrastructure</span>
+            </div>
+
+            <a href="#">En savoir plus... →</a>
+            </div>
+        </article>
+
+        <article class="project-card">
+            <div class="project-visual project-app">
+            <span>◉</span>
+            </div>
+
+            <div class="project-info">
+            <h3>Application web</h3>
+            <p>Site avec API, base de données et interface utilisateur.</p>
+
+            <div class="project-tags">
+                <span>API</span>
+                <span>Base de données</span>
+            </div>
+
+            <a href="#">En savoir plus... →</a>
+            </div>
+        </article>
+        </div>
+    </section>
+
+    <section class="section veille-section light-section" id="veille">
+        <h2>Veille Technologique</h2>
+
+        <div class="veille-heading">
+        <h3>L'implémentation de l'intelligence artificielle dans les entreprises</h3>
+        <p>Suivi sur 2 ans : septembre 2024 - juin 2026</p>
+        </div>
+
+        <div class="veille-grid">
+        <article class="veille-card">
+            <div class="veille-date">SEPTEMBRE 2025</div>
+            <h3>L'IA et les infrastructures</h3>
+            <p>
+            L'adoption de l'IA transforme les besoins des entreprises
+            en cloud, GPU et datacenters.
+            </p>
+            <a href="#">Lire l'article ↗</a>
+        </article>
+
+        <article class="veille-card">
+            <div class="veille-date">JANVIER 2026</div>
+            <h3>Modernisation des systèmes d'information</h3>
+            <p>
+            Les entreprises font évoluer leurs architectures pour intégrer
+            l'IA de manière sécurisée et durable.
+            </p>
+            <a href="#">Lire l'article ↗</a>
+        </article>
+        </div>
+
+        <div class="veille-conclusion">
+        <h3>Conclusion de la veille</h3>
+        <p>
+            L'intelligence artificielle est devenue une composante importante des
+            systèmes d'information. Son déploiement implique de nouveaux besoins
+            en puissance, sécurité, sobriété énergétique et protection des données.
+        </p>
+        </div>
+    </section>
+
+    
+
+    
+
+    <section class="section contact-section light-section" id="contact">
+        <h2>Me Contacter</h2>
+
+        <div class="contact-grid">
+        <a href="mailto:valentinhernoux02@gmail.com" class="contact-card">
+            <div class="contact-icon">✉</div>
+            <div>
+            <h3>Email</h3>
+            <p>valentinhernoux02@gmail.com</p>
+            </div>
+        </a>
+
+        <a href="https://www.linkedin.com/in/valentin-hernoux0/" target="_blank" class="contact-card">
+            <div class="contact-icon">in</div>
+            <div>
+            <h3>LinkedIn</h3>
+            <p>https://www.linkedin.com/in/valentin-hernoux0/</p>
+            </div>
+        </a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-column">
+        <h3>Valentin HERNOUX</h3>
+        <p>
+            Étudiant passionné en informatique et réseaux, spécialisé
+            en solutions d'infrastructure.
+        </p>
+        </div>
+
+        <div class="footer-column">
+        <h4>Liens rapides</h4>
+        <a href="#home">Accueil</a>
+        <a href="#projets">Portfolio E5</a>
+        <a href="#contact">Contact</a>
+        </div>
+
+        <div class="footer-column">
+        <h4>Contact</h4>
+        <p>valentinhernoux02@gmail.com</p>
+        <p>07 61 27 90 67</p>
+        <p>Bois-le-Roi, France</p>
+        </div>
+
+        <div class="footer-bottom">
+        © 2026 Valentin HERNOUX. Tous droits réservés.
+        </div>
+    </footer>
+    
+    <script>
+        function telechargerCV() {
+            const lien = document.createElement("a");
+
+            lien.href = "./cv-valentin-hernoux.pdf";
+            lien.download = "CV-Valentin-Hernoux.pdf";
+
+    document.body.appendChild(lien);
+    lien.click();
+    document.body.removeChild(lien);
+  }
+</script>
+<script>
+const sections = document.querySelectorAll('.section');
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('show');
+        }
+    });
+}, {
+    threshold: 0.15
+});
+
+sections.forEach(section => {
+    observer.observe(section);
+});
+</script>
+
+    
+<script>
+const navbar = document.querySelector('.navbar');
+const lightSections = document.querySelectorAll('.light-section');
+
+window.addEventListener('scroll', () => {
+    let isLight = false;
+    let isBlue = false;
+
+    lightSections.forEach(section => {
+        const rect = section.getBoundingClientRect();
+        if(rect.top <= 120 && rect.bottom >= 120){
+            isLight = true;
+            if(section.classList.contains('veille-section')){
+                isBlue = true;
+            }
+        }
+    });
+
+    navbar.classList.toggle('light', isLight && !isBlue);
+    navbar.classList.toggle('blue', isBlue);
+});
+</script>
+
+<script>
+const langBtn = document.getElementById('langBtn');
+
+langBtn?.addEventListener('click', () => {
+    if(langBtn.textContent === 'FR'){
+        langBtn.textContent = 'EN';
+    }else{
+        langBtn.textContent = 'FR';
+    }
+});
+</script>
+
+<script>
+document.addEventListener("DOMContentLoaded",()=>{
+const btn=document.getElementById("langBtn");
+let lang=localStorage.getItem("portfolioLang")||"fr";
+
+const dict={
+"Accueil":"Home",
+"À propos":"About",
+"À propos de moi":"About Me",
+"Certifications":"Certifications",
+"Parcours":"Background",
+"Projets":"Projects",
+"Veille":"Technology Watch",
+"Contact":"Contact",
+"Bienvenue sur mon Portfolio":"Welcome to my Portfolio",
+"Découvrir mon profil":"Discover my profile",
+"Me contacter":"Contact me",
+"Télécharger mon CV":"Download my Resume",
+"ÉTUDIANT EN BTS SIO - OPTION SISR":"BTS SIO STUDENT - SISR OPTION"
+};
+
+function walk(node){
+ if(node.nodeType===3){
+   let t=node.nodeValue.trim();
+   if(lang==="en" && dict[t]) node.nodeValue=node.nodeValue.replace(t,dict[t]);
+ }
+}
+
+function apply(l){
+ lang=l;
+ if(btn) btn.textContent=l.toUpperCase();
+ if(l==="en"){
+   document.querySelectorAll("*").forEach(el=>{
+      el.childNodes.forEach(walk);
+   });
+ } else {
+   location.reload();
+ }
+ localStorage.setItem("portfolioLang",l);
+}
+
+if(btn){
+ btn.onclick=()=>apply(lang==="fr"?"en":"fr");
+}
+if(lang==="en") apply("en");
+});
+</script>
+
+<script>
+document.addEventListener("DOMContentLoaded",()=>{
+const btn=document.getElementById("langBtn");
+let lang=localStorage.getItem("portfolioLang")||"fr";
+
+const map={
+"Accueil":"Home",
+"À propos":"About",
+"Certifications":"Certifications",
+"Parcours":"Background",
+"Projets":"Projects",
+"Veille":"Technology Watch",
+"Contact":"Contact",
+"ÉTUDIANT EN BTS SIO - OPTION SISR":"BTS SIO STUDENT - SISR OPTION",
+"Bienvenue sur mon Portfolio":"Welcome to my Portfolio",
+"Découvrir mon profil":"Discover my profile",
+"Me contacter":"Contact me",
+"À propos de moi":"About Me",
+"Mes Compétences":"My Skills",
+"Mon Parcours":"My Background",
+"Ticketing":"Ticketing",
+"Gestion des incidents, demandes utilisateurs et suivi des tickets.":"Incident management, user requests and ticket tracking.",
+"Virtualisation":"Virtualization",
+"Machines virtuelles et environnements de test.":"Virtual machines and testing environments.",
+"Active Directory":"Active Directory",
+"Gestion des utilisateurs, groupes, ordinateurs et droits d'accès.":"Management of users, groups, computers and access rights.",
+"TCP/IP & Réseaux":"TCP/IP & Networks",
+"Adressage IP, VLAN, routage, commutation et administration réseau.":"IP addressing, VLANs, routing, switching and network administration.",
+"Packet Tracer":"Packet Tracer",
+"Simulation et conception de topologies réseau Cisco.":"Cisco network topology simulation and design.",
+"Intelligence Artificielle":"Artificial Intelligence",
+"Utilisation d'outils d'IA pour l'automatisation, l'assistance technique et la productivité.":"Use of AI tools for automation, technical support and productivity.",
+"Windows Server":"Windows Server",
+"Administration des serveurs Windows, Active Directory, DNS, DHCP et gestion des utilisateurs.":"Administration of Windows servers, Active Directory, DNS, DHCP and users.",
+"Linux":"Linux",
+"Administration de systèmes Linux, services réseau, scripts et sécurité.":"Linux systems administration, network services, scripting and security.",
+"Formation":"Education",
+"Expérience":"Experience",
+"Télécharger mon CV ↓":"Download my Resume ↓"
+};
+
+function translateNode(node,toEN){
+ if(node.nodeType===3){
+   let t=node.nodeValue.trim();
+   if(toEN && map[t]) node.nodeValue=node.nodeValue.replace(t,map[t]);
+ }
+}
+
+function apply(){
+ if(lang==="en"){
+   document.querySelectorAll("*").forEach(el=>el.childNodes.forEach(n=>translateNode(n,true)));
+ }
+ if(btn) btn.textContent=lang.toUpperCase();
+ localStorage.setItem("portfolioLang",lang);
+}
+
+btn?.addEventListener("click",()=>{
+ if(lang==="fr"){
+   lang="en";
+   apply();
+ }else{
+   localStorage.setItem("portfolioLang","fr");
+   location.reload();
+ }
+});
+
+apply();
+});
+</script>
+</script>
+
+<script>
+document.addEventListener('DOMContentLoaded', ()=>{
+    // Group headers (Formation / Expérience) toggle
+    document.querySelectorAll('.group-header').forEach(header=>{
+        const group = header.closest('.timeline-group');
+        // initialize from aria-expanded
+        if(header.getAttribute('aria-expanded') === 'true'){
+            group.classList.add('open');
+        } else {
+            group.classList.remove('open');
+        }
+
+        header.addEventListener('click', ()=>{
+            const open = group.classList.toggle('open');
+            header.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+
+        header.addEventListener('keydown',(e)=>{
+            if(e.key === 'Enter' || e.key === ' '){
+                e.preventDefault();
+                header.click();
+            }
+        });
+    });
+
+    // Accordion behaviour for parcours cards
+    document.querySelectorAll('.card-header').forEach(header=>{
+        const card = header.closest('.timeline-card');
+        header.addEventListener('click', ()=>{
+            const open = card.classList.toggle('open');
+            header.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+        header.addEventListener('keydown',(e)=>{
+            if(e.key==='Enter' || e.key===' '){
+                e.preventDefault();
+                header.click();
+            }
+        });
+    });
+});
+</script>
+
+</body>
+
+
+    </html>
+</body>
