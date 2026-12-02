@@ -1,0 +1,78 @@
+%PDF-1.4
+%PDF
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 3306 >>
+stream
+BT /F2 25 Tf 0.10 0.13 0.17 rg 42 778 Td (Epreuve E6) Tj ET
+BT /F1 12 Tf 0.32 0.36 0.40 rg 42 754 Td (BTS SIO - Option SISR) Tj ET
+0.78 0.81 0.84 RG 42 732 m 553 732 l S
+BT /F2 15 Tf 0.10 0.13 0.17 rg 42 700 Td (Presentation de mes realisations) Tj ET
+BT /F1 10.5 Tf 0.32 0.36 0.40 rg 42 676 Td (Dans le cadre de l epreuve E6, je presente deux realisations realisees autour) Tj ET
+BT /F1 10.5 Tf 0.32 0.36 0.40 rg 42 658 Td (de l administration des services informatiques : Active Directory et GLPI.) Tj ET
+BT /F1 10.5 Tf 0.32 0.36 0.40 rg 42 640 Td (Ces projets m ont permis de travailler sur la gestion des utilisateurs,) Tj ET
+BT /F1 10.5 Tf 0.32 0.36 0.40 rg 42 622 Td (l organisation d un parc informatique et le suivi des demandes de support.) Tj ET
+0.78 0.81 0.84 RG 42 592 m 553 592 l S
+BT /F2 14 Tf 0.10 0.13 0.17 rg 42 558 Td (1. Mise en place d Active Directory) Tj ET
+BT /F1 10.5 Tf 0.32 0.36 0.40 rg 42 534 Td (L objectif de ce projet etait de centraliser la gestion des comptes utilisateurs.) Tj ET
+BT /F1 10.5 Tf 0.32 0.36 0.40 rg 42 516 Td (J ai cree une organisation avec des unites organisationnelles, des groupes et) Tj ET
+BT /F1 10.5 Tf 0.32 0.36 0.40 rg 42 498 Td (des utilisateurs. Les droits ont ensuite ete attribues selon les besoins.) Tj ET
+BT /F1 10.5 Tf 0.32 0.36 0.40 rg 42 480 Td (Ce travail m a permis de comprendre comment structurer un annuaire et) Tj ET
+BT /F1 10.5 Tf 0.32 0.36 0.40 rg 42 462 Td (d administrer les acces dans un environnement Windows Server.) Tj ET
+0.10 0.13 0.17 rg 48 435 4 4 re f
+BT /F1 10.5 Tf 0.32 0.36 0.40 rg 63 432 Td (Creation et organisation des comptes utilisateurs) Tj ET
+0.10 0.13 0.17 rg 48 413 4 4 re f
+BT /F1 10.5 Tf 0.32 0.36 0.40 rg 63 410 Td (Gestion des groupes et des droits d acces) Tj ET
+0.10 0.13 0.17 rg 48 391 4 4 re f
+BT /F1 10.5 Tf 0.32 0.36 0.40 rg 63 388 Td (Verification de la connexion des utilisateurs) Tj ET
+0.78 0.81 0.84 RG 42 358 m 553 358 l S
+BT /F2 14 Tf 0.10 0.13 0.17 rg 42 324 Td (2. Utilisation de GLPI) Tj ET
+BT /F1 10.5 Tf 0.32 0.36 0.40 rg 42 300 Td (Le second projet concerne GLPI, un outil utilise pour gerer le parc informatique) Tj ET
+BT /F1 10.5 Tf 0.32 0.36 0.40 rg 42 282 Td (et les demandes des utilisateurs. J ai pu enregistrer du materiel, creer des) Tj ET
+BT /F1 10.5 Tf 0.32 0.36 0.40 rg 42 264 Td (tickets et suivre les interventions realisees.) Tj ET
+BT /F1 10.5 Tf 0.32 0.36 0.40 rg 42 246 Td (GLPI facilite le suivi des incidents et garde une trace des actions effectuees.) Tj ET
+0.10 0.13 0.17 rg 48 219 4 4 re f
+BT /F1 10.5 Tf 0.32 0.36 0.40 rg 63 216 Td (Recensement du materiel informatique) Tj ET
+0.10 0.13 0.17 rg 48 197 4 4 re f
+BT /F1 10.5 Tf 0.32 0.36 0.40 rg 63 194 Td (Creation et suivi des tickets utilisateurs) Tj ET
+0.10 0.13 0.17 rg 48 175 4 4 re f
+BT /F1 10.5 Tf 0.32 0.36 0.40 rg 63 172 Td (Historique des interventions de support) Tj ET
+0.78 0.81 0.84 RG 42 142 m 553 142 l S
+BT /F2 13 Tf 0.10 0.13 0.17 rg 42 110 Td (Bilan) Tj ET
+BT /F1 10.5 Tf 0.32 0.36 0.40 rg 42 88 Td (Ces deux projets m ont permis de relier l administration technique au besoin) Tj ET
+BT /F1 10.5 Tf 0.32 0.36 0.40 rg 42 70 Td (des utilisateurs : gerer les acces, organiser le materiel et assurer le support.) Tj ET
+BT /F1 8.5 Tf 0.32 0.36 0.40 rg 42 34 Td (Valentin Hernoux - Portfolio BTS SIO) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Title (Epreuve E6 - BTS SIO SISR) /Author (Valentin Hernoux) /Subject (Active Directory et GLPI) >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000014 00000 n 
+0000000063 00000 n 
+0000000120 00000 n 
+0000000256 00000 n 
+0000000326 00000 n 
+0000000401 00000 n 
+0000003759 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R /Info 7 0 R >>
+startxref
+3878
+%%EOF
