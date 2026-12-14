@@ -528,7 +528,18 @@
             <section class="project-document-section">
                 <h3>À quoi servent les VLAN ?</h3>
                 <p>Les VLAN permettent de séparer logiquement les équipements connectés à un même switch. Chaque groupe forme son propre domaine de diffusion, ce qui aide à organiser le réseau et à limiter la propagation du trafic inutile.</p>
-                <p>Le routeur peut permettre la communication entre VLAN lorsque le plan d’adressage et les interfaces sont configurés. La capture montre la topologie, mais pas les paramètres détaillés : elle ne permet donc pas de confirmer que le routage inter-VLAN est configuré.</p>
+            </section>
+
+            <section class="project-document-section">
+                <h3>Ports access et trunk</h3>
+                <p>Le journal de configuration montre des ports du switch définis en mode access et associés à des VLAN. Un port access relie généralement un poste et transporte le trafic d’un seul VLAN.</p>
+                <p>Pour faire passer plusieurs VLAN sur le lien entre le switch et le routeur, on utilise généralement un trunk 802.1Q. Il transporte le trafic de plusieurs VLAN sur un même lien en conservant leur identifiant. Le journal consulté ne montre pas de configuration trunk : le lien dessiné sur la maquette ne suffit donc pas à confirmer qu’il est configuré ainsi.</p>
+            </section>
+
+            <section class="project-document-section">
+                <h3>Routage entre les VLAN</h3>
+                <p>Par défaut, les VLAN sont isolés les uns des autres. Pour autoriser leurs échanges, le routeur peut assurer le rôle de passerelle. Dans une configuration dite « router-on-a-stick », une sous-interface du routeur est créée pour chaque VLAN, avec son identifiant 802.1Q et une adresse IP qui sert de passerelle aux postes de ce VLAN.</p>
+                <p>Le journal ne montre pas de sous-interfaces ni d’adresses de passerelle configurées sur le routeur Cisco 2911. Le routage inter-VLAN est donc expliqué ici comme un principe de fonctionnement, et non comme une fonction dont la configuration ou le bon fonctionnement sont confirmés sur cette maquette.</p>
             </section>
 
             <section class="project-document-section">
