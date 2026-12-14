@@ -715,6 +715,12 @@ img{max-width:100%}
  gap:28px;
 }
 
+.projects-grid > .project-card:only-child{
+ grid-column:1 / -1;
+ width:min(100%,760px);
+ justify-self:center;
+}
+
 .project-card{
  background:#fff;
  border:1px solid rgba(22,38,58,.06);
