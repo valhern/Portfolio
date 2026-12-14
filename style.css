@@ -711,7 +711,7 @@ img{max-width:100%}
 
 .projects-grid{
  display:grid;
- grid-template-columns:repeat(3,1fr);
+ grid-template-columns:repeat(2,minmax(0,1fr));
  gap:28px;
 }
 
@@ -773,6 +773,17 @@ img{max-width:100%}
 
 .project-app{
  background:linear-gradient(135deg,#091b31,#0f2d4d 40%,#214f99);
+}
+
+.project-cisco{
+ background:linear-gradient(135deg,#08354b,#087e8b 55%,#00a6a6);
+}
+
+.project-cisco span{
+ z-index:1;
+ padding:16px;
+ font-size:clamp(28px,4vw,46px);
+ text-align:center;
 }
 
 .project-info{
@@ -943,13 +954,15 @@ img{max-width:100%}
 }
 
 .project-document-section p,
-.project-document-section ol{
+.project-document-section ol,
+.project-document-section ul{
  color:#40566c;
  font-size:15px;
  line-height:1.75;
 }
 
-.project-document-section ol{
+.project-document-section ol,
+.project-document-section ul{
  padding-left:24px;
 }
 
@@ -965,6 +978,10 @@ img{max-width:100%}
  margin-top:16px;
 }
 
+.project-document-gallery-single{
+ grid-template-columns:1fr;
+}
+
 .project-document-gallery figure{
  margin:0;
 }
@@ -976,6 +993,10 @@ img{max-width:100%}
  object-fit:contain;
  border-radius:8px;
  background:#f2f5f8;
+}
+
+.project-document-gallery-single img{
+ height:clamp(220px,42vw,380px);
 }
 
 .project-document-gallery figcaption{

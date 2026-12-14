@@ -9,7 +9,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="style.css?v=ad-wordmark">
+    <link rel="stylesheet" href="style.css?v=cisco-project">
     </head>
 
 
@@ -401,7 +401,28 @@
                         <span>Microsoft 365</span>
                     </div>
 
-                    <button class="project-more" type="button" data-open-project-dialog>
+                    <button class="project-more" type="button" data-open-project-dialog="ad-project-dialog">
+                        En savoir plus
+                    </button>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-visual project-cisco">
+                    <span>Cisco Packet Tracer</span>
+                </div>
+
+                <div class="project-info">
+                    <h3>Maquette réseau segmentée en VLAN</h3>
+                    <p>Cette maquette Cisco Packet Tracer représente des postes répartis dans dix VLAN, reliés à un switch Cisco 2960 et à un routeur Cisco 2911.</p>
+
+                    <div class="project-tags">
+                        <span>Cisco Packet Tracer</span>
+                        <span>VLAN</span>
+                        <span>Réseaux</span>
+                    </div>
+
+                    <button class="project-more" type="button" data-open-project-dialog="cisco-project-dialog">
                         En savoir plus
                     </button>
                 </div>
@@ -474,6 +495,57 @@
             <section class="project-document-section">
                 <h3>Conclusion de la situation de travail</h3>
                 <p>Le compte utilisateur et l’accès à la messagerie ont été créés avec succès. Cette activité m’a permis de mettre en pratique la gestion des comptes et des groupes dans Active Directory, ainsi que l’application d’une règle de sécurité pour le mot de passe et l’attribution d’une licence Microsoft 365.</p>
+            </section>
+        </article>
+    </dialog>
+
+    <dialog class="project-dialog" id="cisco-project-dialog" aria-labelledby="cisco-project-dialog-title">
+        <article class="project-document">
+            <button class="project-dialog-close" type="button" data-close-project-dialog aria-label="Fermer la fiche">
+                Fermer <span aria-hidden="true">×</span>
+            </button>
+
+            <header class="project-document-header">
+                <p class="project-document-kicker">Réseaux — Cisco Packet Tracer</p>
+                <h2 id="cisco-project-dialog-title">Conception d’une maquette réseau segmentée en VLAN</h2>
+                <p>Cette maquette logique a été réalisée dans Cisco Packet Tracer. La capture montre l’organisation des équipements, sans afficher le chemin local du fichier ni la barre des tâches.</p>
+            </header>
+
+            <section class="project-document-section">
+                <h3>Objectif de la maquette</h3>
+                <p>Représenter un réseau local et visualiser la manière dont des postes peuvent être regroupés en réseaux logiques distincts, tout en étant raccordés à une infrastructure commune.</p>
+            </section>
+
+            <section class="project-document-section">
+                <h3>Équipements et organisation</h3>
+                <ul>
+                    <li>Un switch Cisco 2960 central auquel les postes de travail sont reliés.</li>
+                    <li>Des postes répartis dans dix groupes identifiés par les VLAN 10, 20, 30, 40, 50, 60, 70, 80, 90 et 100.</li>
+                    <li>Un routeur Cisco 2911 raccordé au switch.</li>
+                </ul>
+            </section>
+
+            <section class="project-document-section">
+                <h3>À quoi servent les VLAN ?</h3>
+                <p>Les VLAN permettent de séparer logiquement les équipements connectés à un même switch. Chaque groupe forme son propre domaine de diffusion, ce qui aide à organiser le réseau et à limiter la propagation du trafic inutile.</p>
+                <p>Le routeur peut permettre la communication entre VLAN lorsque le plan d’adressage et les interfaces sont configurés. La capture montre la topologie, mais pas les paramètres détaillés : elle ne permet donc pas de confirmer que le routage inter-VLAN est configuré.</p>
+            </section>
+
+            <section class="project-document-section">
+                <h3>Illustration de la maquette</h3>
+                <div class="project-document-gallery project-document-gallery-single">
+                    <figure>
+                        <img src="image/cisco-vlan-topology.png"
+                             alt="Maquette Packet Tracer : des postes répartis dans dix VLAN sont reliés à un switch central, lui-même connecté à un routeur Cisco 2911."
+                             loading="lazy">
+                        <figcaption>Vue logique du réseau dans Cisco Packet Tracer. La capture a été recadrée pour retirer les informations de la fenêtre et du bureau.</figcaption>
+                    </figure>
+                </div>
+            </section>
+
+            <section class="project-document-section">
+                <h3>Conclusion</h3>
+                <p>Cette maquette permet de visualiser la segmentation d’un réseau local, le rôle du switch dans le raccordement des postes et la place du routeur dans l’architecture. Elle constitue une base pour travailler ensuite sur l’adressage et le routage entre VLAN.</p>
             </section>
         </article>
     </dialog>
@@ -617,18 +689,22 @@ window.addEventListener('scroll', () => {
 
 <script>
 document.addEventListener('DOMContentLoaded', ()=>{
-    const projectDialog = document.getElementById('ad-project-dialog');
-    const openProjectDialogButton = document.querySelector('[data-open-project-dialog]');
-    const closeProjectDialogButton = document.querySelector('[data-close-project-dialog]');
+    document.querySelectorAll('[data-open-project-dialog]').forEach(openButton=>{
+        const dialogId = openButton.getAttribute('data-open-project-dialog');
+        const projectDialog = dialogId ? document.getElementById(dialogId) : null;
+        const closeProjectDialogButton = projectDialog
+            ? projectDialog.querySelector('[data-close-project-dialog]')
+            : null;
 
-    if (projectDialog && openProjectDialogButton && closeProjectDialogButton
-        && typeof projectDialog.showModal === 'function') {
-        openProjectDialogButton.addEventListener('click', ()=>projectDialog.showModal());
-        closeProjectDialogButton.addEventListener('click', ()=>projectDialog.close());
-        projectDialog.addEventListener('click', event=>{
-            if (event.target === projectDialog) projectDialog.close();
-        });
-    }
+        if (projectDialog && closeProjectDialogButton
+            && typeof projectDialog.showModal === 'function') {
+            openButton.addEventListener('click', ()=>projectDialog.showModal());
+            closeProjectDialogButton.addEventListener('click', ()=>projectDialog.close());
+            projectDialog.addEventListener('click', event=>{
+                if (event.target === projectDialog) projectDialog.close();
+            });
+        }
+    });
 
     let scrollAnimation;
     document.querySelectorAll('.nav-links a[href^="#"]').forEach(link=>{
