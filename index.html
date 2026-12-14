@@ -399,29 +399,64 @@
                         <span>Microsoft 365</span>
                     </div>
 
-                    <details class="project-details">
-                        <summary>En savoir plus</summary>
-                        <div class="project-details-content">
-                            <h4>Contexte et objectif</h4>
-                            <p>Lors de mon stage, mon tuteur m’a confié la création du profil d’un nouvel utilisateur et la préparation de sa messagerie. La tâche, prévue pour deux heures, a été réalisée en une heure avec ses explications.</p>
-
-                            <h4>Étapes réalisées</h4>
-                            <ol>
-                                <li>Accéder à l’environnement d’administration et ouvrir la console Active Directory.</li>
-                                <li>Créer le compte utilisateur dans l’emplacement prévu.</li>
-                                <li>Ajouter le compte aux groupes correspondant à ses besoins d’accès.</li>
-                                <li>Définir un mot de passe initial que l’utilisateur devra modifier à sa première connexion.</li>
-                                <li>Attribuer une licence Microsoft 365 de base, utilisable depuis le web, puis vérifier la création du compte et de la messagerie.</li>
-                            </ol>
-
-                            <h4>Résultat et compétences mobilisées</h4>
-                            <p>Le compte et l’accès à la messagerie ont été créés avec succès. Cette réalisation m’a permis de pratiquer la gestion des utilisateurs et des groupes, l’application d’une règle de changement de mot de passe à la première connexion et l’attribution d’une licence Microsoft 365.</p>
-                        </div>
-                    </details>
+                    <button class="project-more" type="button" data-open-project-dialog>
+                        En savoir plus
+                    </button>
                 </div>
             </article>
         </div>
     </section>
+
+    <dialog class="project-dialog" id="ad-project-dialog" aria-labelledby="ad-project-dialog-title">
+        <article class="project-document">
+            <button class="project-dialog-close" type="button" data-close-project-dialog aria-label="Fermer la fiche">
+                Fermer <span aria-hidden="true">×</span>
+            </button>
+
+            <header class="project-document-header">
+                <p class="project-document-kicker">II — Présentation de la situation de travail</p>
+                <h2 id="ad-project-dialog-title">Création d’un profil et configuration de messagerie dans Active Directory</h2>
+                <p>Cette fiche présente une activité réalisée pendant mon stage. Les noms et les informations internes ont été retirés.</p>
+            </header>
+
+            <section class="project-document-section">
+                <h3>Les clients et leurs demandes</h3>
+                <p>Mon tuteur m’a confié la création du profil d’un nouvel utilisateur et la préparation de sa messagerie afin qu’il puisse accéder aux ressources nécessaires à son arrivée.</p>
+            </section>
+
+            <section class="project-document-section">
+                <h3>Le lieu d’exécution et le domaine d’activité</h3>
+                <p>La tâche a été réalisée dans un service informatique, dans le cadre de l’administration des comptes utilisateurs et des services de messagerie d’une organisation.</p>
+            </section>
+
+            <section class="project-document-section">
+                <h3>Temps imparti</h3>
+                <p>La tâche était prévue pour deux heures et a été réalisée en environ une heure.</p>
+            </section>
+
+            <section class="project-document-section">
+                <h3>Degré d’autonomie</h3>
+                <p>J’ai réalisé la tâche avec une autonomie importante, après avoir reçu les explications de mon tuteur sur la création des profils et la configuration de la messagerie.</p>
+            </section>
+
+            <section class="project-document-section">
+                <h3>Chronologie de l’activité et choix techniques</h3>
+                <ol>
+                    <li>Accéder à l’environnement d’administration à distance, puis ouvrir la console Active Directory sur le serveur.</li>
+                    <li>Créer le compte utilisateur dans l’emplacement prévu pour son profil.</li>
+                    <li>Ajouter l’utilisateur aux groupes correspondant à ses besoins d’accès.</li>
+                    <li>Définir un mot de passe initial que l’utilisateur devra modifier lors de sa première connexion, conformément aux règles de sécurité.</li>
+                    <li>Attribuer depuis le centre d’administration Microsoft une licence Microsoft 365 de base, utilisable depuis le web.</li>
+                    <li>Vérifier la création du compte utilisateur et l’accès à la messagerie.</li>
+                </ol>
+            </section>
+
+            <section class="project-document-section">
+                <h3>Conclusion de la situation de travail</h3>
+                <p>Le compte utilisateur et l’accès à la messagerie ont été créés avec succès. Cette activité m’a permis de mettre en pratique la gestion des comptes et des groupes dans Active Directory, ainsi que l’application d’une règle de sécurité pour le mot de passe et l’attribution d’une licence Microsoft 365.</p>
+            </section>
+        </article>
+    </dialog>
 
     <section class="section veille-section light-section" id="veille">
         <div class="veille-intro">
@@ -562,6 +597,19 @@ window.addEventListener('scroll', () => {
 
 <script>
 document.addEventListener('DOMContentLoaded', ()=>{
+    const projectDialog = document.getElementById('ad-project-dialog');
+    const openProjectDialogButton = document.querySelector('[data-open-project-dialog]');
+    const closeProjectDialogButton = document.querySelector('[data-close-project-dialog]');
+
+    if (projectDialog && openProjectDialogButton && closeProjectDialogButton
+        && typeof projectDialog.showModal === 'function') {
+        openProjectDialogButton.addEventListener('click', ()=>projectDialog.showModal());
+        closeProjectDialogButton.addEventListener('click', ()=>projectDialog.close());
+        projectDialog.addEventListener('click', event=>{
+            if (event.target === projectDialog) projectDialog.close();
+        });
+    }
+
     let scrollAnimation;
     document.querySelectorAll('.nav-links a[href^="#"]').forEach(link=>{
         link.addEventListener('click', event=>{
