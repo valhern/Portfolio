@@ -759,7 +759,16 @@ img{max-width:100%}
 }
 
 .project-network{
- background:linear-gradient(135deg,#0c2545,#153f72 48%,#2c7ae8);
+ background:linear-gradient(135deg,#071426,#0c2545);
+}
+
+.project-visual-image{
+ position:relative;
+ z-index:1;
+ display:block;
+ width:min(90%,380px);
+ max-height:calc(100% - 24px);
+ object-fit:contain;
 }
 
 .project-app{
