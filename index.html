@@ -522,24 +522,39 @@
                     <li>Un switch Cisco 2960 central auquel les postes de travail sont reliés.</li>
                     <li>Des postes répartis dans dix groupes identifiés par les VLAN 10, 20, 30, 40, 50, 60, 70, 80, 90 et 100.</li>
                     <li>Un routeur Cisco 2911 raccordé au switch.</li>
+                    <li>Une organisation logique en étoile : les postes convergent vers le switch, qui relie ensuite le routeur.</li>
                 </ul>
             </section>
 
             <section class="project-document-section">
                 <h3>À quoi servent les VLAN ?</h3>
                 <p>Les VLAN permettent de séparer logiquement les équipements connectés à un même switch. Chaque groupe forme son propre domaine de diffusion, ce qui aide à organiser le réseau et à limiter la propagation du trafic inutile.</p>
+                <p>Le switch travaille principalement en couche 2 : il apprend les adresses MAC et achemine les trames dans le VLAN concerné. Les appareils d’un même VLAN peuvent échanger au niveau local ; le switch ne fait pas, à lui seul, le routage entre deux VLAN.</p>
             </section>
 
             <section class="project-document-section">
                 <h3>Ports access et trunk</h3>
                 <p>Le journal de configuration montre des ports du switch définis en mode access et associés à des VLAN. Un port access relie généralement un poste et transporte le trafic d’un seul VLAN.</p>
-                <p>Pour faire passer plusieurs VLAN sur le lien entre le switch et le routeur, on utilise généralement un trunk 802.1Q. Il transporte le trafic de plusieurs VLAN sur un même lien en conservant leur identifiant. Le journal consulté ne montre pas de configuration trunk : le lien dessiné sur la maquette ne suffit donc pas à confirmer qu’il est configuré ainsi.</p>
+                <p>Pour faire passer plusieurs VLAN sur un même lien entre le switch et le routeur, on utilise généralement un trunk 802.1Q. Les trames sont associées à leur VLAN grâce à un identifiant, ce qui permet au routeur de distinguer les réseaux qui partagent le lien. Le journal consulté ne montre pas de configuration trunk : le lien dessiné sur la maquette ne suffit donc pas à confirmer qu’il est configuré ainsi.</p>
             </section>
 
             <section class="project-document-section">
                 <h3>Routage entre les VLAN</h3>
-                <p>Par défaut, les VLAN sont isolés les uns des autres. Pour autoriser leurs échanges, le routeur peut assurer le rôle de passerelle. Dans une configuration dite « router-on-a-stick », une sous-interface du routeur est créée pour chaque VLAN, avec son identifiant 802.1Q et une adresse IP qui sert de passerelle aux postes de ce VLAN.</p>
+                <p>Par défaut, les VLAN sont isolés les uns des autres. Pour autoriser leurs échanges, le routeur peut assurer le rôle de passerelle. Dans une configuration dite « router-on-a-stick », une sous-interface du routeur est créée pour chaque VLAN, avec son identifiant 802.1Q et une adresse IP qui sert de passerelle aux postes de ce VLAN. Le routeur achemine alors les paquets entre les réseaux selon sa table de routage.</p>
                 <p>Le journal ne montre pas de sous-interfaces ni d’adresses de passerelle configurées sur le routeur Cisco 2911. Le routage inter-VLAN est donc expliqué ici comme un principe de fonctionnement, et non comme une fonction dont la configuration ou le bon fonctionnement sont confirmés sur cette maquette.</p>
+            </section>
+
+            <section class="project-document-section">
+                <h3>Adressage IP et services réseau</h3>
+                <p>Dans un plan d’adressage avec routage inter-VLAN classique, on associe généralement un sous-réseau IP distinct à chaque VLAN. Les postes doivent recevoir une adresse et un masque adaptés, ainsi que la passerelle correspondant à leur VLAN. Aucun plan d’adressage ni aucune adresse IP ne sont visibles dans la capture ou le journal consulté.</p>
+                <p>Un service DHCP pourrait attribuer automatiquement ces paramètres, avec une étendue par VLAN. Si le serveur DHCP se trouve dans un autre réseau, le routeur doit relayer les requêtes. Le DNS peut ensuite résoudre les noms des équipements et services. Aucun serveur DHCP ou DNS n’est représenté dans cette maquette ; leur présence et leur configuration ne sont donc pas établies.</p>
+            </section>
+
+            <section class="project-document-section">
+                <h3>Sécurité, disponibilité et vérifications</h3>
+                <p>Le journal mentionne la commande <code>switchport port-security</code>, qui peut limiter les adresses MAC acceptées sur un port. Les paramètres précis de cette protection ne sont pas établis. La séparation en VLAN ne remplace pas un filtrage : des listes de contrôle d’accès sur le routeur peuvent limiter les communications entre réseaux, par exemple pour isoler un VLAN invité.</p>
+                <p>Le protocole STP sert à éviter les boucles de niveau 2 lorsqu’il existe plusieurs chemins entre les switches. Aucun lien redondant n’est visible ici ; la maquette ne permet donc pas d’évaluer la redondance ni la continuité de service. Le switch et le routeur centraux sont aussi des points de dépendance de cette topologie.</p>
+                <p>Pour valider une configuration complète, on peut examiner les VLAN, les trunks, les interfaces et la table de routage avec <code>show vlan brief</code>, <code>show interfaces trunk</code>, <code>show ip interface brief</code> et <code>show ip route</code>, puis tester l’accès à la passerelle et les communications autorisées entre VLAN. Les résultats de ces vérifications ne sont pas disponibles dans les éléments consultés.</p>
             </section>
 
             <section class="project-document-section">
@@ -556,7 +571,7 @@
 
             <section class="project-document-section">
                 <h3>Conclusion</h3>
-                <p>Cette maquette permet de visualiser la segmentation d’un réseau local, le rôle du switch dans le raccordement des postes et la place du routeur dans l’architecture. Elle constitue une base pour travailler ensuite sur l’adressage et le routage entre VLAN.</p>
+                <p>Cette maquette illustre une architecture locale centralisée autour d’un switch, la segmentation en VLAN et le raccordement d’un routeur. Le journal confirme certaines commandes sur le switch, mais ne suffit pas à valider le trunk, l’adressage IP, les services réseau ou le routage inter-VLAN. Ces éléments sont présentés comme des principes et des pistes de vérification, pas comme des fonctions dont le bon fonctionnement est démontré.</p>
             </section>
         </article>
     </dialog>
