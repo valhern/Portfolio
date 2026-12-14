@@ -776,14 +776,7 @@ img{max-width:100%}
 }
 
 .project-cisco{
- background:linear-gradient(135deg,#08354b,#087e8b 55%,#00a6a6);
-}
-
-.project-cisco span{
- z-index:1;
- padding:16px;
- font-size:clamp(28px,4vw,46px);
- text-align:center;
+ background:linear-gradient(135deg,#071426,#0c2545);
 }
 
 .project-info{
