@@ -816,6 +816,61 @@ img{max-width:100%}
  transform:translateX(4px);
 }
 
+.project-details{
+ margin-top:20px;
+ padding-top:16px;
+ border-top:1px solid #e6edf5;
+}
+
+.project-details summary{
+ display:inline-flex;
+ align-items:center;
+ gap:8px;
+ color:var(--navy);
+ font-weight:800;
+ cursor:pointer;
+ list-style:none;
+}
+
+.project-details summary::-webkit-details-marker{
+ display:none;
+}
+
+.project-details summary::after{
+ content:"+";
+ font-size:20px;
+ line-height:1;
+}
+
+.project-details[open] summary::after{
+ content:"−";
+}
+
+.project-details-content{
+ padding-top:16px;
+}
+
+.project-details-content h4{
+ margin:18px 0 8px;
+ color:var(--navy);
+}
+
+.project-details-content p,
+.project-details-content ol{
+ color:var(--muted);
+ line-height:1.7;
+}
+
+.project-details-content ol{
+ margin:0 0 18px;
+ padding-left:22px;
+}
+
+.project-details-content li{
+ padding-left:4px;
+ margin-bottom:8px;
+}
+
 /* VEILLE */
 .veille-section{
  background:#f6f7f9;
